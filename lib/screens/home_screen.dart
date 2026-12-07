@@ -6,6 +6,7 @@ import '../view_models/location_view_model.dart';
 import '../view_models/photos_view_model.dart';
 import '../widgets/widgets.dart';
 import 'camera_screen.dart';
+import 'gallery_screen.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
